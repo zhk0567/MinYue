@@ -1,0 +1,247 @@
+{
+  "version": 1,
+  "mode": "garageband_touch_instrument",
+  "single_instrument": true,
+  "instruments": [
+    {
+      "id": "guzheng",
+      "zh": "古筝",
+      "en": "guzheng",
+      "family": "plucked",
+      "status": "ready",
+      "approximate": false,
+      "range": {
+        "low": "D2",
+        "high": "D6"
+      },
+      "license": "CC0-1.0",
+      "source": "XSXB-Band-Samples / guzheng",
+      "source_url": "https://github.com/sparklecatta-lang/XSXB-Band-Samples",
+      "map_file": "samples/guzheng/tone_map.json"
+    },
+    {
+      "id": "guqin",
+      "zh": "古琴",
+      "en": "guqin",
+      "family": "plucked",
+      "status": "empty",
+      "approximate": false,
+      "range": {
+        "low": "C2",
+        "high": "D5"
+      },
+      "license": null,
+      "source": null,
+      "source_url": null,
+      "map_file": null
+    },
+    {
+      "id": "pipa",
+      "zh": "琵琶",
+      "en": "pipa",
+      "family": "plucked",
+      "status": "empty",
+      "approximate": false,
+      "range": {
+        "low": "A2",
+        "high": "E5"
+      },
+      "license": null,
+      "source": null,
+      "source_url": null,
+      "map_file": null
+    },
+    {
+      "id": "erhu",
+      "zh": "二胡",
+      "en": "erhu",
+      "family": "bowed",
+      "status": "ready",
+      "approximate": false,
+      "range": {
+        "low": "D3",
+        "high": "A5"
+      },
+      "license": "CC0-1.0",
+      "source": "sfzinstruments/aliexpress-erhu",
+      "source_url": "https://github.com/sfzinstruments/aliexpress-erhu",
+      "map_file": "samples/erhu/tone_map.json"
+    },
+    {
+      "id": "dizi",
+      "zh": "笛子",
+      "en": "dizi",
+      "family": "wind",
+      "status": "empty",
+      "approximate": false,
+      "range": {
+        "low": "A4",
+        "high": "D7"
+      },
+      "license": null,
+      "source": null,
+      "source_url": null,
+      "map_file": null
+    },
+    {
+      "id": "xiao",
+      "zh": "箫",
+      "en": "xiao",
+      "family": "wind",
+      "status": "ready",
+      "approximate": true,
+      "range": {
+        "low": "F3",
+        "high": "C6"
+      },
+      "license": "CC0-1.0",
+      "source": "XSXB-Band-Samples / xiao（recorder 整形近似）",
+      "source_url": "https://github.com/sparklecatta-lang/XSXB-Band-Samples",
+      "map_file": "samples/xiao/tone_map.json"
+    },
+    {
+      "id": "sheng",
+      "zh": "笙",
+      "en": "sheng",
+      "family": "wind",
+      "status": "empty",
+      "approximate": false,
+      "range": {
+        "low": "G3",
+        "high": "G6"
+      },
+      "license": null,
+      "source": null,
+      "source_url": null,
+      "map_file": null
+    },
+    {
+      "id": "suona",
+      "zh": "唢呐",
+      "en": "suona",
+      "family": "wind",
+      "status": "ready",
+      "approximate": true,
+      "range": {
+        "low": "A#3",
+        "high": "F6"
+      },
+      "license": "CC0-1.0",
+      "source": "XSXB-Band-Samples / suona-oboe（oboe 整形近似）",
+      "source_url": "https://github.com/sparklecatta-lang/XSXB-Band-Samples",
+      "map_file": "samples/suona/tone_map.json"
+    },
+    {
+      "id": "yangqin",
+      "zh": "扬琴",
+      "en": "yangqin",
+      "family": "struck",
+      "status": "empty",
+      "approximate": false,
+      "range": {
+        "low": "F3",
+        "high": "C7"
+      },
+      "license": null,
+      "source": null,
+      "source_url": null,
+      "map_file": null
+    },
+    {
+      "id": "ruan",
+      "zh": "阮",
+      "en": "ruan",
+      "family": "plucked",
+      "status": "empty",
+      "approximate": false,
+      "range": {
+        "low": "G2",
+        "high": "A4"
+      },
+      "license": null,
+      "source": null,
+      "source_url": null,
+      "map_file": null
+    },
+    {
+      "id": "liuqin",
+      "zh": "柳琴",
+      "en": "liuqin",
+      "family": "plucked",
+      "status": "empty",
+      "approximate": false,
+      "range": {
+        "low": "G3",
+        "high": "G6"
+      },
+      "license": null,
+      "source": null,
+      "source_url": null,
+      "map_file": null
+    },
+    {
+      "id": "zhongruan",
+      "zh": "中阮",
+      "en": "zhongruan",
+      "family": "plucked",
+      "status": "empty",
+      "approximate": false,
+      "range": {
+        "low": "G2",
+        "high": "E5"
+      },
+      "license": null,
+      "source": null,
+      "source_url": null,
+      "map_file": null
+    },
+    {
+      "id": "konghou",
+      "zh": "箜篌",
+      "en": "konghou",
+      "family": "plucked",
+      "status": "empty",
+      "approximate": false,
+      "range": {
+        "low": "C2",
+        "high": "C6"
+      },
+      "license": null,
+      "source": null,
+      "source_url": null,
+      "map_file": null
+    },
+    {
+      "id": "bianzhong",
+      "zh": "编钟",
+      "en": "bianzhong",
+      "family": "percussion",
+      "status": "empty",
+      "approximate": false,
+      "range": {
+        "low": "C3",
+        "high": "C6"
+      },
+      "license": null,
+      "source": null,
+      "source_url": null,
+      "map_file": null
+    },
+    {
+      "id": "drum_chinese",
+      "zh": "中国鼓",
+      "en": "Chinese drum",
+      "family": "percussion",
+      "status": "empty",
+      "approximate": false,
+      "range": {
+        "low": "C2",
+        "high": "C4"
+      },
+      "license": null,
+      "source": null,
+      "source_url": null,
+      "map_file": null
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+# Downloaded / generated audio (keep LICENSE + tone_map)
+samples/**/audio/
+samples/_cache/
+*.wav
+*.flac
+*.mp3
+*.ogg
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp

@@ -1,0 +1,15 @@
+{
+  "instrument": "xiao",
+  "urls": {
+    "F3": "/samples/xiao/audio/BassRecorder_SusVib_F2_rr1_Main-xiao.flac",
+    "A3": "/samples/xiao/audio/BassRecorder_SusVib_A2_rr1_Main-xiao.flac",
+    "C4": "/samples/xiao/audio/TenRecorder_Sus_C3_rr1_Main-xiao.flac",
+    "F#4": "/samples/xiao/audio/TenRecorder_Sus_Fs3_rr1_Main-xiao.flac",
+    "A#4": "/samples/xiao/audio/TenRecorder_Sus_As3_rr1_Main-xiao.flac",
+    "E5": "/samples/xiao/audio/TenRecorder_Sus_E4_rr1_Main-xiao.flac",
+    "G5": "/samples/xiao/audio/TenRecorder_SusVib_G4_rr1_Main-xiao.flac",
+    "C6": "/samples/xiao/audio/TenRecorder_Sus_C5_rr1_Main-xiao.flac"
+  },
+  "count": 8,
+  "preview_stub": false
+}

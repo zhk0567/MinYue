@@ -1,0 +1,15 @@
+{
+  "instrument": "suona",
+  "urls": {
+    "A#2": "/samples/suona/audio/Oboe_Sus_As2_v1_Main-suona.flac",
+    "A#3": "/samples/suona/audio/Oboe_Sus_As3_v1_Main-suona.flac",
+    "A#4": "/samples/suona/audio/Oboe_Sus_As4_v1_Main-suona.flac",
+    "D3": "/samples/suona/audio/Oboe_Sus_D3_v1_Main-suona.flac",
+    "D5": "/samples/suona/audio/Oboe_Sus_D5_v1_Main-suona.flac",
+    "F3": "/samples/suona/audio/Oboe_Sus_F3_v1_Main-suona.flac",
+    "F4": "/samples/suona/audio/Oboe_Sus_F4_v1_Main-suona.flac",
+    "F5": "/samples/suona/audio/Oboe_Sus_F5_v1_Main-suona.flac"
+  },
+  "count": 8,
+  "preview_stub": false
+}

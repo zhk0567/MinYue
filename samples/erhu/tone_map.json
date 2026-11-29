@@ -1,0 +1,15 @@
+{
+  "instrument": "erhu",
+  "urls": {
+    "D5": "/samples/erhu/audio/erhu_d5_sus_rr1.wav",
+    "F5": "/samples/erhu/audio/erhu_f5_sus_rr1.wav",
+    "G5": "/samples/erhu/audio/erhu_g5_sus_rr1.wav",
+    "B5": "/samples/erhu/audio/erhu_b5_sus_rr1.wav",
+    "C6": "/samples/erhu/audio/erhu_c6_sus_rr1.wav",
+    "E6": "/samples/erhu/audio/erhu_e6_sus_rr1.wav",
+    "F6": "/samples/erhu/audio/erhu_f6_sus_rr1.wav",
+    "A6": "/samples/erhu/audio/erhu_a6_sus_rr1.wav"
+  },
+  "count": 8,
+  "preview_stub": false
+}

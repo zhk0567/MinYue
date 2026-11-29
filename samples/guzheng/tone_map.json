@@ -1,0 +1,15 @@
+{
+  "instrument": "guzheng",
+  "urls": {
+    "D2": "/samples/guzheng/audio/guzheng-38-v1-rr1.flac",
+    "A2": "/samples/guzheng/audio/guzheng-45-v1-rr1.flac",
+    "F3": "/samples/guzheng/audio/guzheng-53-v1-rr1.flac",
+    "A3": "/samples/guzheng/audio/guzheng-57-v1-rr1.flac",
+    "D4": "/samples/guzheng/audio/guzheng-62-v1-rr1.flac",
+    "G4": "/samples/guzheng/audio/guzheng-67-v1-rr1.flac",
+    "D5": "/samples/guzheng/audio/guzheng-74-v1-rr1.flac",
+    "D6": "/samples/guzheng/audio/guzheng-86-v1-rr1.flac"
+  },
+  "count": 8,
+  "preview_stub": false
+}

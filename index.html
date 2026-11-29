@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>民乐库乐队 · 可演奏虚拟乐器</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <div class="brand">
+        <h1>民乐库乐队</h1>
+        <p>GarageBand 式触控乐器 · 单乐器实时演奏</p>
+      </div>
+      <div class="top-actions">
+        <button type="button" id="enable-audio" class="btn primary">启用音频</button>
+        <label class="vel-label">力度
+          <input type="range" id="velocity" min="20" max="127" value="96" />
+        </label>
+        <span id="status-pill" class="pill">未启用音频</span>
+      </div>
+    </header>
+
+    <main class="layout">
+      <aside class="instrument-rail" aria-label="乐器列表">
+        <div class="rail-head">
+          <h2>传统乐器</h2>
+          <p id="rail-summary" class="muted">加载中…</p>
+        </div>
+        <ul id="instrument-list" class="instrument-list"></ul>
+      </aside>
+
+      <section class="stage" aria-label="演奏台">
+        <div class="stage-head">
+          <div>
+            <h2 id="current-name">选择一件乐器</h2>
+            <p id="current-meta" class="muted"></p>
+          </div>
+          <div id="note-display" class="note-display">—</div>
+        </div>
+
+        <div id="empty-banner" class="empty-banner hidden" role="status">
+          暂无开源采样，琴键不可弹。列表保留空位，便于后续接入。
+        </div>
+
+        <div id="approx-banner" class="approx-banner hidden" role="note">
+          当前音色为开源近似采样（非原生真乐器全量采样），仅供试奏；脚注会显示来源与许可。
+        </div>
+
+        <div id="load-banner" class="load-banner hidden">正在加载采样…</div>
+
+        <div class="keyboard-wrap">
+          <div id="keyboard" class="keyboard" aria-label="屏幕钢琴键"></div>
+        </div>
+
+        <div class="hints">
+          <p>白键：<kbd>Z</kbd>–<kbd>M</kbd>　黑键：<kbd>S</kbd> <kbd>D</kbd> <kbd>G</kbd> <kbd>H</kbd> <kbd>J</kbd>　上一八度：<kbd>Q</kbd>–<kbd>U</kbd></p>
+          <p>延音：按住 <kbd>Space</kbd>　也可连接 MIDI 键盘</p>
+        </div>
+
+        <footer id="license-foot" class="license-foot muted">选择乐器后显示采样来源与许可。</footer>
+      </section>
+    </main>
+  </div>
+
+  <script src="/static/Tone.js"></script>
+  <script>
+    if (typeof Tone === "undefined") {
+      document.write('<script src="https://unpkg.com/tone@14.8.49/build/Tone.js"><\\/script>');
+    }
+  </script>
+  <script src="/static/engine.js"></script>
+  <script src="/static/app.js"></script>
+</body>
+</html>
