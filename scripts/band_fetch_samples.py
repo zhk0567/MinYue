@@ -1,11 +1,11 @@
-"""Fetch open-source Chinese instrument samples (file-by-file) for MinYue Band.
+"""Fetch open-source Chinese instrument samples (file-by-file) for ICH Band.
 
 Avoids huge zip downloads. Uses GitHub Contents API + raw file URLs.
 
 PowerShell::
 
     cd F:\\commercial\\minyue-band
-    python -u scripts\\fetch_samples.py
+    python -u scripts\\band_fetch_samples.py
 """
 
 from __future__ import annotations
@@ -22,8 +22,8 @@ import urllib.request
 from pathlib import Path
 
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
-SAMPLES_DIR = PROJECT_ROOT / "samples"
-MANIFEST_PATH = PROJECT_ROOT / "instruments_manifest.json"
+SAMPLES_DIR = PROJECT_ROOT / "band" / "samples"
+MANIFEST_PATH = PROJECT_ROOT / "band" / "instruments_manifest.json"
 NOTE_NAMES = ["C", "C#", "D", "D#", "E", "F", "F#", "G", "G#", "A", "A#", "B"]
 UA = {"User-Agent": "MinYue-Band-Fetcher/1.0"}
 
@@ -400,7 +400,7 @@ def fetch_xsxb_from_sfz(instrument_id: str, sfz_name: str, max_samples: int) -> 
 
 def main(argv: list[str] | None = None) -> int:
     """CLI entrypoint."""
-    parser = argparse.ArgumentParser(description="Fetch MinYue Band samples file-by-file")
+    parser = argparse.ArgumentParser(description="Fetch ICH Band samples file-by-file")
     parser.add_argument(
         "--instruments",
         default="erhu,guzheng,xiao,suona",
@@ -428,7 +428,7 @@ def main(argv: list[str] | None = None) -> int:
         except (urllib.error.URLError, RuntimeError, OSError, json.JSONDecodeError) as exc:
             print(f"[FAIL] {instrument_id}: {exc}", file=sys.stderr, flush=True)
             print(
-                "[HINT] If network fails, run: python -u scripts\\make_preview_samples.py",
+                "[HINT] If network fails, run: python -u scripts\\band_make_preview_samples.py",
                 file=sys.stderr,
                 flush=True,
             )

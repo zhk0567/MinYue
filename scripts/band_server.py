@@ -1,9 +1,9 @@
-"""Local server for MinYue Band playable instruments.
+"""Local server for MinYue Band (GarageBand-style playable instruments).
 
 PowerShell::
 
     cd F:\\commercial\\minyue-band
-    python scripts\\server.py
+    python scripts\\band_server.py
     # open http://127.0.0.1:8766
 """
 
@@ -19,7 +19,7 @@ from typing import Any
 from urllib.parse import unquote, urlparse
 
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
-BAND_DIR = PROJECT_ROOT
+BAND_DIR = PROJECT_ROOT / "band"
 SAMPLES_DIR = BAND_DIR / "samples"
 MANIFEST_PATH = BAND_DIR / "instruments_manifest.json"
 

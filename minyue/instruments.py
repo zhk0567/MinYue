@@ -1,4 +1,4 @@
-"""Canonical Chinese traditional instrument vocabulary for MinYue Band."""
+"""Canonical Chinese traditional instrument vocabulary for ICH captions."""
 
 from __future__ import annotations
 
@@ -119,7 +119,7 @@ def get_instrument(key: str) -> dict[str, Any]:
         KeyError: If the key is unknown.
     """
     if key not in INSTRUMENTS:
-        raise KeyError(f"Unknown instrument: {key!r}")
+        raise KeyError(f"Unknown ICH instrument: {key!r}")
     return INSTRUMENTS[key]
 
 

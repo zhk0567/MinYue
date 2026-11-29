@@ -1,0 +1,14 @@
+{
+  "caption": "A Chinese guofeng song with clear Mandarin vocals, led by erhu and guzheng, nostalgic, in a duo traditional-instrument arrangement. Traditional Chinese instruments dominate the mix; modern elements remain sparse and supportive. Avoid modern drum kit and electric or synth bass.",
+  "is_instrumental": false,
+  "bpm": 78,
+  "keyscale": "A minor",
+  "timesignature": "4",
+  "language": "zh",
+  "instruments": ["erhu", "guzheng"],
+  "genre": "guofeng_vocal",
+  "texture": "duo",
+  "heritage_tag": "",
+  "allow_modern_drums": false,
+  "allow_modern_bass": false
+}

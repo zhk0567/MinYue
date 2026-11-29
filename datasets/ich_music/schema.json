@@ -1,0 +1,62 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ace-step.local/schemas/ich_music_sample.json",
+  "title": "ICHMusicSample",
+  "type": "object",
+  "required": [
+    "caption",
+    "is_instrumental",
+    "instruments",
+    "genre"
+  ],
+  "properties": {
+    "caption": {
+      "type": "string",
+      "minLength": 20,
+      "description": "English-first caption with stable instrument tokens."
+    },
+    "is_instrumental": {
+      "type": "boolean"
+    },
+    "bpm": {
+      "type": ["number", "null"]
+    },
+    "keyscale": {
+      "type": "string"
+    },
+    "timesignature": {
+      "type": "string"
+    },
+    "language": {
+      "type": "string",
+      "description": "zh for guofeng vocals; unknown/empty for instrumental."
+    },
+    "instruments": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "type": "string" },
+      "description": "Canonical keys; first item is the lead instrument."
+    },
+    "genre": {
+      "type": "string",
+      "enum": ["traditional_instrumental", "guofeng_vocal"]
+    },
+    "texture": {
+      "type": "string",
+      "enum": ["solo", "duo", "ensemble"]
+    },
+    "heritage_tag": {
+      "type": "string",
+      "description": "Optional ICH project name."
+    },
+    "allow_modern_drums": {
+      "type": "boolean",
+      "default": false
+    },
+    "allow_modern_bass": {
+      "type": "boolean",
+      "default": false
+    }
+  },
+  "additionalProperties": true
+}

@@ -196,7 +196,7 @@
       console.error(err);
       setPill("加载失败");
       els.empty.classList.remove("hidden");
-      els.empty.textContent = `采样未就绪：${err.message || err}。请先运行 scripts/ich_band_fetch_samples.py`;
+      els.empty.textContent = `采样未就绪：${err.message || err}。请先运行 scripts/band_fetch_samples.py`;
       setKeysDisabled(true);
       engine.clearInstrument();
     } finally {

@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "note": "Canonical keys must stay in sync with minyue/instruments.py",
+  "instruments": {
+    "guzheng": {"zh": "古筝", "en": "guzheng", "family": "plucked"},
+    "guqin": {"zh": "古琴", "en": "guqin", "family": "plucked"},
+    "pipa": {"zh": "琵琶", "en": "pipa", "family": "plucked"},
+    "erhu": {"zh": "二胡", "en": "erhu", "family": "bowed"},
+    "dizi": {"zh": "笛子", "en": "dizi", "family": "wind"},
+    "xiao": {"zh": "箫", "en": "xiao", "family": "wind"},
+    "sheng": {"zh": "笙", "en": "sheng", "family": "wind"},
+    "suona": {"zh": "唢呐", "en": "suona", "family": "wind"},
+    "yangqin": {"zh": "扬琴", "en": "yangqin", "family": "struck"},
+    "ruan": {"zh": "阮", "en": "ruan", "family": "plucked"},
+    "liuqin": {"zh": "柳琴", "en": "liuqin", "family": "plucked"},
+    "zhongruan": {"zh": "中阮", "en": "zhongruan", "family": "plucked"},
+    "konghou": {"zh": "箜篌", "en": "konghou", "family": "plucked"},
+    "bianzhong": {"zh": "编钟", "en": "bianzhong", "family": "percussion"},
+    "drum_chinese": {"zh": "中国鼓", "en": "Chinese drum", "family": "percussion"}
+  }
+}

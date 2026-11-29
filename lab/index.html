@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ICH 单一乐器听评台</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700&family=Noto+Serif+SC:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <div>
+        <h1>非遗民乐 · 单一乐器听评台</h1>
+        <p class="sub" id="modeLabel">加载中…</p>
+      </div>
+      <div class="meta-chips" id="metaChips"></div>
+    </header>
+
+    <main class="layout">
+      <aside class="rail" aria-label="乐器列表">
+        <div class="rail-head">
+          <h2>全部传统乐器</h2>
+          <p id="progressText" class="muted"></p>
+          <label class="filter">
+            <span>筛选</span>
+            <select id="statusFilter">
+              <option value="all">全部</option>
+              <option value="ready">可试听</option>
+              <option value="empty">暂无样例</option>
+            </select>
+          </label>
+        </div>
+        <nav id="instrumentList" class="instrument-list"></nav>
+      </aside>
+
+      <section class="stage" aria-live="polite">
+        <div id="emptyState" class="empty-panel hidden">
+          <h2>暂无样例</h2>
+          <p>该乐器尚无单一独奏 baseline。后续生成时请使用 <code>texture=solo</code> 且 <code>instruments</code> 仅含这一件。</p>
+        </div>
+
+        <div id="detailPanel" class="detail hidden">
+          <header class="detail-head">
+            <h2 id="detailTitle"></h2>
+            <p id="detailFamily" class="muted"></p>
+          </header>
+
+          <div id="sampleTabs" class="sample-tabs"></div>
+
+          <div class="player-block">
+            <audio id="player" controls preload="metadata"></audio>
+            <div id="trackPicker" class="track-picker"></div>
+          </div>
+
+          <dl class="facts" id="facts"></dl>
+
+          <div class="block">
+            <h3>Prompt / Caption</h3>
+            <pre id="promptBox" class="prompt-box"></pre>
+          </div>
+
+          <div class="block" id="lyricsBlock">
+            <h3>歌词</h3>
+            <pre id="lyricsBox" class="prompt-box"></pre>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="foot">
+      <details>
+        <summary>多乐器样例（本听评台不使用）</summary>
+        <ul id="oosList" class="oos"></ul>
+      </details>
+    </footer>
+  </div>
+  <script src="/static/app.js"></script>
+</body>
+</html>

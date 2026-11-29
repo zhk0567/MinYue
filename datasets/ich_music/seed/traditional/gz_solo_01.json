@@ -1,0 +1,14 @@
+{
+  "caption": "A traditional Chinese instrumental piece featuring guzheng as the primary timbre, meditative, performed as a solo arrangement. Lead voice is the guzheng. Authentic acoustic Chinese traditional instrument tone with natural room ambience; no pop vocal. Avoid modern drum kit and electric or synth bass.",
+  "is_instrumental": true,
+  "bpm": 72,
+  "keyscale": "D major",
+  "timesignature": "4",
+  "language": "unknown",
+  "instruments": ["guzheng"],
+  "genre": "traditional_instrumental",
+  "texture": "solo",
+  "heritage_tag": "",
+  "allow_modern_drums": false,
+  "allow_modern_bass": false
+}

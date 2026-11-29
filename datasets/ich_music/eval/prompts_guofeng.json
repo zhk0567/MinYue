@@ -1,0 +1,66 @@
+{
+  "version": 1,
+  "genre": "guofeng_vocal",
+  "prompts": [
+    {
+      "id": "gf_erhu_ballad",
+      "instruments": ["erhu", "guzheng"],
+      "texture": "duo",
+      "mood": "nostalgic moonlit parting",
+      "duration": 120,
+      "bpm": 78,
+      "key_scale": "A minor",
+      "lyrics": "[Verse 1]\n月色爬上旧屋檐\n琴声轻轻到耳边\n\n[Chorus]\n若问归期未有期\n唯有二胡诉别离"
+    },
+    {
+      "id": "gf_pipa_heroine",
+      "instruments": ["pipa", "dizi"],
+      "texture": "duo",
+      "mood": "heroic wuxia journey",
+      "duration": 120,
+      "bpm": 100,
+      "key_scale": "E minor",
+      "lyrics": "[Verse 1]\n刀光剑影过江南\n琵琶声里说平安\n\n[Chorus]\n且将心事付流水\n一曲琵琶到天边"
+    },
+    {
+      "id": "gf_guzheng_love",
+      "instruments": ["guzheng"],
+      "texture": "solo",
+      "mood": "gentle romantic longing",
+      "duration": 100,
+      "bpm": 72,
+      "key_scale": "C major",
+      "lyrics": "[Verse 1]\n花开一季又一季\n筝语轻轻诉心事\n\n[Chorus]\n愿君听我筝中意\n莫负春风好时光"
+    },
+    {
+      "id": "gf_dizi_festival",
+      "instruments": ["dizi", "yangqin", "drum_chinese"],
+      "texture": "ensemble",
+      "mood": "bright spring festival",
+      "duration": 90,
+      "bpm": 112,
+      "key_scale": "G major",
+      "lyrics": "[Verse 1]\n灯笼高高挂门前\n笛声欢笑满街巷\n\n[Chorus]\n新岁到来福满堂\n国风一曲贺吉祥"
+    },
+    {
+      "id": "gf_xiao_night",
+      "instruments": ["xiao", "guqin"],
+      "texture": "duo",
+      "mood": "quiet night contemplation",
+      "duration": 110,
+      "bpm": 64,
+      "key_scale": "D minor",
+      "lyrics": "[Verse 1]\n夜半箫声落庭院\n古琴低回伴云烟\n\n[Chorus]\n人间何处寻清静\n一缕箫心到明天"
+    },
+    {
+      "id": "gf_ensemble_epic",
+      "instruments": ["erhu", "pipa", "dizi", "sheng"],
+      "texture": "ensemble",
+      "mood": "epic historical panorama",
+      "duration": 150,
+      "bpm": 92,
+      "key_scale": "A minor",
+      "lyrics": "[Verse 1]\n江山如画入眼帘\n丝竹合鸣忆当年\n\n[Chorus]\n千古兴亡多少事\n都付民乐弦管间"
+    }
+  ]
+}

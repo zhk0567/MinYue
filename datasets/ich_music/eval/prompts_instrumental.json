@@ -1,0 +1,78 @@
+{
+  "version": 1,
+  "genre": "traditional_instrumental",
+  "prompts": [
+    {
+      "id": "inst_gz_solo_calm",
+      "instruments": ["guzheng"],
+      "texture": "solo",
+      "mood": "calm and meditative",
+      "duration": 60,
+      "bpm": 70,
+      "key_scale": "D major"
+    },
+    {
+      "id": "inst_erhu_solo_sorrow",
+      "instruments": ["erhu"],
+      "texture": "solo",
+      "mood": "sorrowful and lyrical",
+      "duration": 60,
+      "bpm": 66,
+      "key_scale": "A minor"
+    },
+    {
+      "id": "inst_pipa_solo_martial",
+      "instruments": ["pipa"],
+      "texture": "solo",
+      "mood": "martial and energetic",
+      "duration": 60,
+      "bpm": 108,
+      "key_scale": "E minor"
+    },
+    {
+      "id": "inst_dizi_xiao_duo",
+      "instruments": ["dizi", "xiao"],
+      "texture": "duo",
+      "mood": "pastoral spring morning",
+      "duration": 90,
+      "bpm": 84,
+      "key_scale": "G major"
+    },
+    {
+      "id": "inst_silk_bamboo_ensemble",
+      "instruments": ["dizi", "erhu", "yangqin", "pipa"],
+      "texture": "ensemble",
+      "mood": "elegant Jiangnan silk-and-bamboo",
+      "duration": 120,
+      "bpm": 88,
+      "key_scale": "C major"
+    },
+    {
+      "id": "inst_guqin_solo_ancient",
+      "instruments": ["guqin"],
+      "texture": "solo",
+      "mood": "ancient scholarly solitude",
+      "duration": 90,
+      "bpm": 60,
+      "key_scale": "D minor"
+    },
+    {
+      "id": "inst_suona_festive",
+      "instruments": ["suona", "drum_chinese"],
+      "texture": "duo",
+      "mood": "festive village celebration",
+      "duration": 60,
+      "bpm": 120,
+      "key_scale": "G major"
+    },
+    {
+      "id": "inst_sheng_ensemble",
+      "instruments": ["sheng", "dizi", "erhu"],
+      "texture": "ensemble",
+      "mood": "ceremonial and spacious",
+      "duration": 90,
+      "bpm": 76,
+      "key_scale": "F major"
+    }
+  ]
+}

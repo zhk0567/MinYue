@@ -1,65 +1,76 @@
-# MinYue Band
+# MinYue
 
-GarageBand-style playable virtual instruments for Chinese traditional music.
+Language-to-music product layer for **Chinese traditional instruments** (民乐).
 
-Single-instrument touch piano UI in the browser (mouse / computer keyboard / MIDI), with open-source or CC0 samples when available. Missing instruments stay as empty slots.
+Built around [ACE-Step](https://github.com/ace-step/ACE-Step) as the generation backend. This repo is the domain product: captions, datasets, listening lab, and a GarageBand-style playable band — not a full ACE-Step fork.
 
-## Features
+> **Suggested GitHub rename:** `minyue-band` → **`minyue`** (Settings → General → Repository name).
 
-- 15 traditional instruments in the browser list
-- Ready: guzheng, erhu, xiao (approx), suona (approx)
-- Empty slots for the rest until CC0 samples are available
-- Tone.js sampler engine with sustain (Space) and Web MIDI
-- Local static server (default `127.0.0.1:8766`)
+## What’s included
+
+| Piece | Path | Role |
+|-------|------|------|
+| Vocab + captions | `minyue/` | 15 instruments, prompt builders, lab catalog |
+| Dataset specs | `datasets/ich_music/` | Schema, seed metadata, eval prompts |
+| Generate CLI | `scripts/generate.py` | Text → music via ACE-Step API |
+| Listening lab | `lab/` + `scripts/lab_server.py` | Single-instrument listen UI (`:8765`) |
+| Playable band | `band/` + `scripts/band_server.py` | Touch instruments UI (`:8766`) |
+
+## Requirements
+
+- Python 3.11+
+- A running **ACE-Step 1.5** API server for generation (default `http://127.0.0.1:8001`)
+- Modern browser for lab / band
 
 ## Quick start (Windows PowerShell)
 
 ```powershell
 cd F:\commercial\minyue-band
 
-# 1) Fetch CC0 samples (requires network; uses GitHub API mirrors)
-python -u scripts\fetch_samples.py
+# Text → music (ACE-Step API must be up)
+python scripts\generate.py --instruments guzheng --genre traditional_instrumental --dry-run
+python scripts\generate.py --instruments guzheng --genre traditional_instrumental
 
-# Offline fallback (synthetic preview tones, not authentic samples):
-# python -u scripts\make_preview_samples.py
+# Listening lab
+python scripts\lab_server.py
+# http://127.0.0.1:8765
 
-# 2) Start server
-python scripts\server.py
+# Playable band
+python -u scripts\band_fetch_samples.py
+python scripts\band_server.py
+# http://127.0.0.1:8766
 ```
 
-Open [http://127.0.0.1:8766](http://127.0.0.1:8766), click **启用音频**, then play.
+Validate seed metadata:
+
+```powershell
+python scripts\validate_dataset.py --root .\datasets\ich_music\seed
+```
 
 ## Layout
 
+```text
+minyue/                 # Python package (import minyue)
+datasets/ich_music/     # schema, seeds, eval prompts
+lab/                    # listen-only web UI
+band/                   # playable instruments web UI
+scripts/
+  generate.py
+  lab_server.py
+  band_server.py
+  band_fetch_samples.py
+  band_make_preview_samples.py
+  validate_dataset.py
+output/generate/        # generated audio (local, gitignored)
 ```
-minyue-band/
-  index.html                 # UI
-  instruments_manifest.json  # 15 instruments (ready|empty)
-  instruments.py             # shared vocabulary
-  static/                    # Tone.js + app/engine/css
-  samples/                   # downloaded audio (gitignored)
-  scripts/
-    server.py
-    fetch_samples.py
-    make_preview_samples.py
-```
 
-## Sample sources
+## ACE-Step relationship
 
-| Instrument | Source | License | Notes |
-|------------|--------|---------|-------|
-| erhu | [sfzinstruments/aliexpress-erhu](https://github.com/sfzinstruments/aliexpress-erhu) | CC0 | Real erhu |
-| guzheng | [XSXB-Band-Samples](https://github.com/sparklecatta-lang/XSXB-Band-Samples) | CC0 | Real guzheng-oriented |
-| xiao | XSXB-Band `xiao` | CC0 | Approximate (recorder-shaped) |
-| suona | XSXB-Band `suona-oboe` | CC0 | Approximate (oboe-shaped) |
+- **This repo:** product UX + ICH vocabulary + datasets + band samples tooling  
+- **ACE-Step:** model weights, training, `/release_task` API  
 
-Audio files are **not** stored in git. Re-run `fetch_samples.py` after clone.
-
-## Requirements
-
-- Python 3.11+ (stdlib only for server / fetch / preview)
-- Modern browser with Web Audio
+Point generation at your API with `--api-url`, and optionally set `ICH_DIT_CHECKPOINT` / `MINYUE_OUTPUT_DIR`.
 
 ## License
 
-Code in this repository is MIT. Instrument sample libraries remain under their upstream licenses (typically CC0); see each `samples/*/LICENSE` after fetch.
+Code: MIT. Band audio samples stay under upstream licenses (typically CC0) after `band_fetch_samples.py`; they are not committed to git.
